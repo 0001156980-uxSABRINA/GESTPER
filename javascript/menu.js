@@ -16,7 +16,7 @@ menuBtn.addEventListener('click', () => {
 
 function sair() {
     if (confirm("Deseja realmente sair?")) {
-        window.location.href = "login.html"; 
+        window.location.href = "index.html"; 
     }
 }
 

@@ -1,7 +1,7 @@
 {
     "short_name":"Gestper",
     "name" : "Gerenciamento de Permanência",
-    "start_url" :"./login.html",
+    "start_url" :"./index.html",
     "scope": "./",
     "display": "standalone",
     "background_color": "#ffffff",

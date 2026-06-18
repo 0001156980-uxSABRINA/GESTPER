@@ -6,21 +6,19 @@
     <meta http-equiv='X-UA-Compatible' content='IE=edge'>
     <title>Login - Gestper</title>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <link rel='stylesheet' type='text/css' media='screen' href='css/login.css'>
-<<<<<<< HEAD
-
-    <link rel="manifest" href="manifest.json" />
-    <meta name="theme_color" content="#d6efd" />
-
-    <meta name="apple-mobile-wep-app-capable" content="yes" />
-    <meta name="apple-mobile-wep-app-status-bar-style" content="default" />
-    <meta name="apple-mobile-wep-app-title" content="Gestper" />
     
+    <link rel='stylesheet' type='text/css' media='screen' href='css/index.css'>
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#d6efd" />
+
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Gestper" />
 
     <link rel="apple-touch-icon" href="imagens/logo-192.png" />
     <link rel="icon" href="imagens/logo-192.png" />
-=======
->>>>>>> 42d3c98a22c3999b5d3f10ace2acb47d81aabfe1
 </head>
 
 <body>
@@ -40,9 +38,7 @@
 
                 <h2>Sistema Gestper</h2>
 
-                <p>
-                    Plataforma de gerenciamento e cadastro de alunos
-                </p>
+                <p>Plataforma de gerenciamento e cadastro de alunos</p>
             </div>
 
             <div class="input-group">
@@ -50,12 +46,7 @@
 
                 <div class="input-area">
                     <span class="input-icon">✉</span>
-
-                    <input
-                        type="email"
-                        id="email"
-                        placeholder="Digite o seu email"
-                    >
+                    <input type="email" id="email" placeholder="Digite o seu email">
                 </div>
             </div>
 
@@ -64,12 +55,7 @@
 
                 <div class="input-area">
                     <span class="input-icon">🔒</span>
-
-                    <input
-                        type="password"
-                        id="password"
-                        placeholder="Digite sua senha"
-                    >
+                    <input type="password" id="password" placeholder="Digite sua senha">
                 </div>
             </div>
 
@@ -91,17 +77,15 @@
 
     <script src='javascript/login.js'></script>
 
-<<<<<<< HEAD
+    <!-- Service Worker -->
     <script>
         if ('serviceWorker' in navigator) {
             navigator.serviceWorker.register('./service-worker.js')
-            .then(() => console.log("Pronto!Seu site agora é um App"))
-            .catch((err) => console.log("Erro ao criar App:", err));
+                .then(() => console.log("PWA ativada"))
+                .catch(err => console.log("Erro PWA:", err));
         }
     </script>
 
-=======
->>>>>>> 42d3c98a22c3999b5d3f10ace2acb47d81aabfe1
 </body>
 
 </html>
